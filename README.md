@@ -40,4 +40,4 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 * Anoushka Rai
 * Manaswi Dugar
 * Rohnish Middha
-* Ronav Pai Panemangalore
+* [Ronav Pai Panemangalore](https://github.com/ronpai-0101)
