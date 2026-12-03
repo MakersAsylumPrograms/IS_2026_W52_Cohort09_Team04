@@ -1,5 +1,5 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 04
+## 2026 Week 52 Cohort 09 Team 04
 ## VocaSense
 
 ### Problem Statement
@@ -14,7 +14,6 @@ When the user silently mouths a word, the muscles around their lips, cheeks and 
 
 Once the word is recognised, it appears on a connected screen and is converted into speech using a text-to-speech system. The small speaker attached near the user's collar then speaks the word aloud so that people nearby can hear it. If the system cannot recognise the word clearly, it asks the user to try again. After each word, the system waits for the next input and repeats the same process. Initially, VocaSense will be trained to recognise a small set of common words such as HELP, YES, NO, STOP and HELLO.
 
-Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
 ## License
