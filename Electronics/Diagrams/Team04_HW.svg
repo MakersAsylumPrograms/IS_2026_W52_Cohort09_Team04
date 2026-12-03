@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="495" viewBox="30.0 40.0 810.0 495.0"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="#000"/></marker></defs><rect x="30.0" y="40.0" width="810.0" height="495.0" fill="#ffffff"/>
+<rect x="530.93" y="310.0" width="74.28" height="140.0" rx="11.1" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="362.56" y="60.0" width="118.85" height="70.0" rx="10.5" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="508.65" y="60.0" width="118.85" height="70.0" rx="10.5" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="60.0" y="250.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="199.14" y="250.0" width="118.85" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="342.75" y="250.0" width="118.85" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="50.0" y="440.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="199.14" y="440.0" width="118.85" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="352.66" y="440.0" width="118.85" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="110.0" y="200.0" width="307.03" height="33.0" rx="5.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="114.95" y="390.0" width="316.94" height="33.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="700.0" y="245.0" width="120.0" height="270.0" rx="18.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<path d="M605.2,380.0 L700.0,380.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M481.4,95.0 L508.6,95.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M568.1,130.0 L568.1,310.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M180.0,280.0 L199.1,280.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M318.0,280.0 L342.8,280.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M170.0,470.0 L199.1,470.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M318.0,470.0 L352.7,470.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M461.6,280.0 L536.4,450.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M471.5,455.0 L594.1,450.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<text x="568.1" y="376.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Seeed XIAO</text>
+<text x="568.1" y="390.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">ESP32-S3</text>
+<text x="422.0" y="91.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">5V USB Power</text>
+<text x="422.0" y="105.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Supply</text>
+<text x="568.1" y="84.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Voltage</text>
+<text x="568.1" y="98.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">regulation</text>
+<text x="568.1" y="113.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">module</text>
+<text x="120.0" y="283.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">BioAmp EXG Pill</text>
+<text x="258.6" y="283.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">BioAmp Cable v3</text>
+<text x="402.2" y="269.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Neo Gel</text>
+<text x="402.2" y="283.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Electrodes</text>
+<text x="402.2" y="298.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">(MSGST-27x)</text>
+<text x="110.0" y="473.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">BioAmp EXG Pill</text>
+<text x="258.6" y="473.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">BioAmp Cable v3</text>
+<text x="412.1" y="459.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Neo Gel</text>
+<text x="412.1" y="473.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Electrodes</text>
+<text x="412.1" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">(MSGST-27x)</text>
+<text x="263.5" y="220.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Channel1</text>
+<text x="273.4" y="410.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Channel 2</text>
+<text x="760.0" y="383.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Smartphone</text>
+</svg>

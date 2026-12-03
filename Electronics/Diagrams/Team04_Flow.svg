@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1115" height="1660" viewBox="55.0 -10.0 1115.0 1660.0"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="#000"/></marker></defs><rect x="55.0" y="-10.0" width="1115.0" height="1660.0" fill="#ffffff"/>
+<rect x="950.0" y="120.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="950.0" y="210.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="612.5" y="637.0" width="192.5" height="50.0" rx="7.5" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="950.0" y="290.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<ellipse cx="1010.0" cy="411.5" rx="40.0" ry="38.5" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="100.0" y="50.0" width="100.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<rect x="90.0" y="130.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="626.88" y="720.0" width="156.25" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="90.0" y="280.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="620.0" y="473.0" width="170.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="612.5" y="560.0" width="185.0" height="50.0" rx="7.5" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="640.0" y="270.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="90.0" y="354.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="900.0" y="473.0" width="170.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="90.0" y="205.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="309.38" y="313.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="351.255,464.5 429.38,503.0 351.255,541.5 273.13,503.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="640.0,813.0 776.25,813.0 756.25,890.0 620.0,890.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="90.0" y="550.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="698.12,910.0 748.12,960.0 698.12,1010.0 648.12,960.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="281.26" y="669.0" width="140.0" height="80.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="291.26" y="577.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="625.0" y="1050.0" width="150.0" height="90.0" rx="13.5" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="90.0" y="679.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="100.0" y="767.0" width="100.0" height="60.0" rx="30.0" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<rect x="610.0" y="10.0" width="185.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="640.0" y="170.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="150.0,428.0 225.0,473.0 150.0,518.0 75.0,473.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<ellipse cx="700.0" cy="400.0" rx="50.0" ry="50.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="520.0,180.0 580.0,225.0 520.0,270.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="500.0" y="320.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="652.5" y="90.0" width="100.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="960.0" y="30.0" width="100.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<path d="M1010.0,90.0 L1010.0,120.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1010.0,180.0 L1010.0,210.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1020.7,270.0 L1016.4,290.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M707.7,687.0 L706.3,720.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1010.0,350.0 L1010.0,373.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1010.0,450.0 L1010.0,470.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M150.0,110.0 L150.0,130.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M150.0,190.0 L150.0,205.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M150.0,265.0 L150.0,280.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M703.0,780.0 L700.7,813.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M705.0,533.0 L705.0,560.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M706.2,610.0 L707.5,637.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M225.0,473.0 L225.0,343.0 L309.4,343.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M700.0,330.0 L700.0,350.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M150.0,340.0 L150.0,354.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M900.0,503.0 L790.0,503.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M150.0,414.0 L150.0,428.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M429.4,343.0 L429.4,503.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M351.3,541.5 L351.3,577.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M273.1,503.0 L273.1,580.0 L210.0,580.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M698.1,890.0 L698.1,910.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M698.8,1010.0 L699.4,1050.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M351.3,749.0 L351.3,679.0 L150.0,679.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M610.0,40.0 L638.0,50.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M701.6,150.0 L700.9,170.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M701.6,150.0 L700.9,170.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M700.0,230.0 L700.0,270.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M150.0,518.0 L150.0,550.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M700.0,450.0 L700.3,470.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M490.0,1100.0 L480.0,1100.0 L625.0,1100.0" fill="none" stroke="#000000" stroke-width="3"/>
+<path d="M490.0,40.0 L610.0,40.0" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M490.0,1100.0 L490.0,40.0" fill="none" stroke="#000000" stroke-width="3"/>
+<path d="M620.0,120.0 L620.0,70.0" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M540.0,120.0 L620.0,120.0" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M540.0,120.0 L540.0,190.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M351.3,637.0 L351.3,669.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M150.0,739.0 L150.0,767.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M550.4,270.0 L550.8,322.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M560.0,440.0 L560.0,380.0" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M702.5,70.0 L702.5,90.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M560.0,440.0 L640.0,470.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<text x="1010.0" y="146.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">User wears and</text>
+<text x="1010.0" y="160.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">adjustsVocaSense</text>
+<text x="1025.0" y="253.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Switch ON the system</text>
+<text x="708.8" y="658.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Sensors detect and collect</text>
+<text x="708.8" y="672.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">thesignals</text>
+<text x="1010.0" y="309.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Are the sensors</text>
+<text x="1010.0" y="323.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">properlyplaced</text>
+<text x="1010.0" y="338.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">and working?</text>
+<text x="1010.0" y="415.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">YES</text>
+<text x="150.0" y="83.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">START</text>
+<text x="150.0" y="156.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Power ON the</text>
+<text x="150.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">System</text>
+<text x="705.0" y="746.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Signals are sent for</text>
+<text x="705.0" y="760.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">processing</text>
+<text x="150.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Initialize EMG</text>
+<text x="150.0" y="306.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Sensors and</text>
+<text x="150.0" y="320.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Communication</text>
+<text x="150.0" y="335.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Interfaces</text>
+<text x="705.0" y="499.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">User silently mouths a</text>
+<text x="705.0" y="513.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">word</text>
+<text x="705.0" y="581.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Facial muscles create</text>
+<text x="705.0" y="595.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">electricalsignals</text>
+<text x="700.0" y="289.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Speaker</text>
+<text x="700.0" y="303.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">announces the</text>
+<text x="700.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">wordaloud</text>
+<text x="150.0" y="366.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Establish</text>
+<text x="150.0" y="380.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Connection with</text>
+<text x="150.0" y="394.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Facial</text>
+<text x="150.0" y="409.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Electrodes</text>
+<text x="985.0" y="506.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">System is ready</text>
+<text x="150.0" y="217.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Initialise</text>
+<text x="150.0" y="231.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Microcontroller</text>
+<text x="150.0" y="245.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">and Processing</text>
+<text x="150.0" y="260.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Unit</text>
+<text x="369.4" y="325.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check Electrode</text>
+<text x="369.4" y="339.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Contact and</text>
+<text x="369.4" y="353.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Sensor</text>
+<text x="369.4" y="368.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Connectivity</text>
+<text x="351.3" y="499.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Is electrode contact</text>
+<text x="351.3" y="513.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">satisfactory?</text>
+<text x="698.1" y="847.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Unwanted noise is</text>
+<text x="698.1" y="862.3" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">removed</text>
+<text x="150.0" y="562.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Reposition</text>
+<text x="150.0" y="576.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Electrodes and</text>
+<text x="150.0" y="590.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Re-establish</text>
+<text x="150.0" y="605.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Connection</text>
+<text x="698.1" y="949.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">AI studies</text>
+<text x="698.1" y="963.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">the signal</text>
+<text x="698.1" y="978.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">pattern</text>
+<text x="351.3" y="691.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Store baseline</text>
+<text x="351.3" y="705.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">signals and</text>
+<text x="351.3" y="719.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">caliberation</text>
+<text x="351.3" y="734.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">parameters</text>
+<text x="351.3" y="603.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Perform Sensor</text>
+<text x="351.3" y="617.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Caliberation</text>
+<text x="700.0" y="1091.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">AI compares them with</text>
+<text x="700.0" y="1105.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">learnedword patterns</text>
+<text x="150.0" y="683.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Initialise</text>
+<text x="150.0" y="698.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Signal</text>
+<text x="150.0" y="712.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Processing and</text>
+<text x="150.0" y="727.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Recognition</text>
+<text x="150.0" y="741.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Modules</text>
+<text x="150.0" y="800.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">SYSTEM READY</text>
+<text x="702.5" y="43.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Is the word recognised?</text>
+<text x="700.0" y="189.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Recognised word</text>
+<text x="700.0" y="203.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">is displayedon</text>
+<text x="700.0" y="218.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">the screen</text>
+<text x="290.0" y="417.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">YES</text>
+<text x="150.0" y="462.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Are all sensors</text>
+<text x="150.0" y="476.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">connected</text>
+<text x="150.0" y="491.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">successfully?</text>
+<text x="700.0" y="389.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">System waits</text>
+<text x="700.0" y="403.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">for the next</text>
+<text x="700.0" y="418.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">word</text>
+<text x="261.3" y="548.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">NO</text>
+<text x="130.0" y="536.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">NO</text>
+<text x="550.0" y="228.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">NO</text>
+<text x="1100.0" y="1620.4" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#000000" text-anchor="middle">♡ neuroxx</text>
+<text x="560.0" y="346.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Ask the user to</text>
+<text x="560.0" y="360.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">try again</text>
+<text x="370.0" y="560.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">YES</text>
+<text x="702.5" y="123.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">YES</text>
+<text x="1010.0" y="63.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">START</text>
+<text x="205.0" y="1268.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Hardware Diagram</text>
+</svg>
