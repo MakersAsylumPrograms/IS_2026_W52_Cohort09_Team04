@@ -1,0 +1,177 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram id="hwblock" name="HW Block Diagram">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--38" edge="1" parent="1" source="nTY7f8hsEUhNfwqxTxU--9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="nTY7f8hsEUhNfwqxTxU--37" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;direction=south;" value="Seeed XIAO ESP32-S3" vertex="1">
+          <mxGeometry height="140" width="74.28" x="530.93" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--13" edge="1" parent="1" source="nTY7f8hsEUhNfwqxTxU--11" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="nTY7f8hsEUhNfwqxTxU--12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p&gt;5V USB Power Supply&lt;/p&gt;" vertex="1">
+          <mxGeometry height="70" width="118.85" x="362.56" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--14" edge="1" parent="1" source="nTY7f8hsEUhNfwqxTxU--12" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="nTY7f8hsEUhNfwqxTxU--9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--12" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="&lt;br&gt;&lt;p&gt;Voltage regulation module&lt;/p&gt;" vertex="1">
+          <mxGeometry height="70" width="118.85" x="508.65" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--17" edge="1" parent="1" source="nTY7f8hsEUhNfwqxTxU--15" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="nTY7f8hsEUhNfwqxTxU--16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&#xa;BioAmp EXG Pill&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--19" edge="1" parent="1" source="nTY7f8hsEUhNfwqxTxU--16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="nTY7f8hsEUhNfwqxTxU--18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--16" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="&#xa;BioAmp Cable v3&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="118.85" x="199.14" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--18" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="&#xa;Neo Gel Electrodes (MSGST-27x)&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="118.85" x="342.75" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--20" edge="1" parent="1" source="nTY7f8hsEUhNfwqxTxU--21" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="nTY7f8hsEUhNfwqxTxU--23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="BioAmp EXG Pill" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--22" edge="1" parent="1" source="nTY7f8hsEUhNfwqxTxU--23" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="nTY7f8hsEUhNfwqxTxU--24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--23" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="BioAmp Cable v3" vertex="1">
+          <mxGeometry height="60" width="118.85" x="199.14" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--24" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="Neo Gel Electrodes (MSGST-27x)" vertex="1">
+          <mxGeometry height="60" width="118.85" x="352.66" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--25" edge="1" parent="1" source="nTY7f8hsEUhNfwqxTxU--18" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.073;entryY=1;entryDx=0;entryDy=0;" target="nTY7f8hsEUhNfwqxTxU--9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="689.4" y="450" as="sourcePoint" />
+            <mxPoint x="738.92" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--26" edge="1" parent="1" source="nTY7f8hsEUhNfwqxTxU--24" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.851;entryY=1;entryDx=0;entryDy=0;" target="nTY7f8hsEUhNfwqxTxU--9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="570.55" y="430" as="sourcePoint" />
+            <mxPoint x="620.07" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Channel1" vertex="1">
+          <mxGeometry height="33" width="307.03" x="110" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Channel 2" vertex="1">
+          <mxGeometry height="33" width="316.94" x="114.95" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="nTY7f8hsEUhNfwqxTxU--37" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="Smartphone" vertex="1">
+          <mxGeometry height="270" width="120" x="700" y="245" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="NjZ-bjHyCueXueU-vFRw" name="Page-2">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-8" edge="1" parent="1" source="Dta77Aa2rC2T5tG5S6Wt-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Dta77Aa2rC2T5tG5S6Wt-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="USB Power Bank&amp;nbsp;&lt;br&gt;(5V)" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-9" edge="1" parent="1" source="Dta77Aa2rC2T5tG5S6Wt-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Dta77Aa2rC2T5tG5S6Wt-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="427.5" y="220" />
+              <mxPoint x="427.5" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Power Distribution &amp;amp; Fuse" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-10" edge="1" parent="1" source="Dta77Aa2rC2T5tG5S6Wt-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Dta77Aa2rC2T5tG5S6Wt-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="290" />
+              <mxPoint x="500" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-11" edge="1" parent="1" source="Dta77Aa2rC2T5tG5S6Wt-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Dta77Aa2rC2T5tG5S6Wt-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="545" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;Microcontroller&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;Seeed Studio&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;XIAO ESP32-S3&amp;nbsp;&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;BLE / Wi-Fi on-chip&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="135" x="360" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;Status LEDs&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;(1-2x + Resistors)&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0);&quot;&gt;(Screen + Speaker TTS)&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0);&quot;&gt;(external, via BLE / Wi-Fi)&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-14" edge="1" parent="1" source="Dta77Aa2rC2T5tG5S6Wt-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Dta77Aa2rC2T5tG5S6Wt-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="290" />
+              <mxPoint x="340" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;Surface EMG Sensor&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;BioAmp EXG Pill +&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;Electrodes&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-15" edge="1" parent="1" source="Dta77Aa2rC2T5tG5S6Wt-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Dta77Aa2rC2T5tG5S6Wt-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="370" />
+              <mxPoint x="350" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;Push Buttons&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;(Optional, 1-2x Tactile)&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="5V" vertex="1">
+          <mxGeometry height="30" width="60" x="320" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="5V" vertex="1">
+          <mxGeometry height="30" width="60" x="410" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;Analog / ADC&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="250" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Digital" vertex="1">
+          <mxGeometry height="30" width="60" x="260" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Digital" vertex="1">
+          <mxGeometry height="30" width="60" x="510" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BLE/Wi-Fi" vertex="1">
+          <mxGeometry height="30" width="60" x="510" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Dta77Aa2rC2T5tG5S6Wt-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;Interfaces and pins (XIAO ESP32-S3 prototype)&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;ADC: DO (GPIO 1): BioAmp EXG Pill (HW3)&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;Digital In: D1-D2 (GPIO 2, 3): Optional Push Buttons (HW4) with internal pull-ups Digital Out: D3-D4 (GPIO 4, 5): Status LEDs (HW6) via current-limiting resistors Wireless: On-chip BLE / Wi-Fi to Smartphone for display Ul and speaker / TTS audio&lt;/p&gt;&lt;p class=&quot;p1&quot; style=&quot;margin: 0px; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Helvetica; color: rgb(0, 0, 0); text-align: start;&quot;&gt;Power: 5V from USB Power Bank (HW1) via Power Distribution &amp;amp; Fuse (HW2); no power switch; 3.3V from XIAO powers EMG sensor&lt;/p&gt;" vertex="1">
+          <mxGeometry height="20" width="410" x="370" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="-2rif1hYivwZIYtbilKt-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Power Supply" vertex="1">
+          <mxGeometry height="30" width="120" x="250" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="-2rif1hYivwZIYtbilKt-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Brain/Control" vertex="1">
+          <mxGeometry height="30" width="120" x="370" y="420" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
