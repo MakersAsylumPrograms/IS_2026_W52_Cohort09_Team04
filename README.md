@@ -37,7 +37,7 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 
 * [Maker's Asylum](https://github.com/MakersAsylumIndia)
 * [Anool](https://github.com/Anool)
-* Anoushka Rai
+* [Anoushka Rai](https://github.com/ashh2026)
 * Manaswi Dugar
 * Rohnish Middha
 * [Ronav Pai Panemangalore](https://github.com/ronpai-0101)
